@@ -65,7 +65,7 @@ Plataforma de reconocimiento automatizado para auditorías de seguridad autoriza
 
 `FastAPI` `Python` `Next.js` `PostgreSQL` `Railway`
 
-[![Código](https://img.shields.io/badge/CÓDIGO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/francovillagra/recon-scope)
+![Código a pedido](https://img.shields.io/badge/CÓDIGO_A_PEDIDO-555555?style=for-the-badge&logo=github&logoColor=white)
 [![Demo](https://img.shields.io/badge/DEMO-3FB950?style=for-the-badge&logo=vercel&logoColor=white)](https://recon-scope.vercel.app)
 
 ---
@@ -76,7 +76,7 @@ SIEM liviano de Blue Team que ingiere logs, detecta patrones de ataque en tiempo
 
 `FastAPI` `Python` `Redis Streams` `Next.js` `WebSockets` `PostgreSQL`
 
-[![Código](https://img.shields.io/badge/CÓDIGO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/francovillagra/log-sentinel)
+![Código a pedido](https://img.shields.io/badge/CÓDIGO_A_PEDIDO-555555?style=for-the-badge&logo=github&logoColor=white)
 [![Demo](https://img.shields.io/badge/DEMO-3FB950?style=for-the-badge&logo=vercel&logoColor=white)](https://log-sentinel-eta.vercel.app/)
 
 ---
@@ -87,7 +87,7 @@ API REST endurecida para producción con JWT (access de 15 min / refresh de 7 d�
 
 `Next.js` `TypeScript` `JWT` `bcrypt` `Redis` `Prisma`
 
-[![Código](https://img.shields.io/badge/CÓDIGO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/francovillagra/auth-api-security)
+![Código a pedido](https://img.shields.io/badge/CÓDIGO_A_PEDIDO-555555?style=for-the-badge&logo=github&logoColor=white)
 [![Demo](https://img.shields.io/badge/DEMO-3FB950?style=for-the-badge&logo=vercel&logoColor=white)](https://auth-api-production.vercel.app)
 
 ---
@@ -98,7 +98,7 @@ Escáner de vulnerabilidades web que detecta security headers faltantes, SSL inv
 
 `Next.js` `TypeScript` `Zod` `Recharts`
 
-[![Código](https://img.shields.io/badge/CÓDIGO-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/francovillagra/web-vulnerability-scanner)
+![Código a pedido](https://img.shields.io/badge/CÓDIGO_A_PEDIDO-555555?style=for-the-badge&logo=github&logoColor=white)
 [![Demo](https://img.shields.io/badge/DEMO-3FB950?style=for-the-badge&logo=vercel&logoColor=white)](https://web-vulnerability-scanner-red.vercel.app)
 
 ---
