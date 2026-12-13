@@ -16,7 +16,7 @@
 
 Soy Desarrollador Full Stack: construyo aplicaciones web aplicando ciberseguridad desde el diseño. Expongo vulnerabilidades construyendo herramientas ofensivas, para neutralizarlas. Combino desarrollo en TypeScript/Next.js y Python/FastAPI con seguridad a lo largo de todo el ciclo de vida del software (SDLC).
 
-Actualmente estudio la Licenciatura en Ciberdefensa (FADENA), con base sólida en Desarrollo Full Stack (UTN). Todos mis proyectos están desplegados en producción, construidos con estándares profesionales de seguridad.
+Actualmente estudio la Licenciatura en Ciberdefensa (FADENA), con base sólida en Desarrollo Full Stack (UTN). Los proyectos con interfaz tienen una demo pública para probarlos sin crear cuenta, y están construidos con estándares profesionales de seguridad.
 
 ---
 
