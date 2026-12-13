@@ -94,9 +94,9 @@ API REST endurecida para producción con JWT (access de 15 min / refresh de 7 d�
 
 ### 🛡️ Web Vulnerability Scanner
 
-Escáner de vulnerabilidades web que detecta security headers faltantes, SSL inválido, cookies inseguras, vectores de XSS y exposición a SQL injection. Stateless, con un dashboard de resultados limpio.
+Escáner pasivo de seguridad web: revisa HTTPS y el certificado TLS (vencido, autofirmado, de otro dominio o por vencer), security headers faltantes, flags de cookies (Secure, HttpOnly, SameSite) y fugas de información como versiones del servidor o stack traces. Cada hallazgo trae severidad y recomendación, con exportación a JSON.
 
-`Next.js` `TypeScript` `Zod` `Recharts`
+`Next.js` `TypeScript` `Zod` `Upstash Redis` `Vitest`
 
 ![Código a pedido](https://img.shields.io/badge/CÓDIGO_A_PEDIDO-555555?style=for-the-badge&logo=github&logoColor=white)
 [![Demo](https://img.shields.io/badge/DEMO-3FB950?style=for-the-badge&logo=vercel&logoColor=white)](https://web-vulnerability-scanner-red.vercel.app)
