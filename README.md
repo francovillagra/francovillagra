@@ -72,12 +72,12 @@ Plataforma de reconocimiento automatizado para auditorías de seguridad autoriza
 
 ### 🔍 Log-Sentinel
 
-SIEM liviano de Blue Team que ingiere logs, detecta patrones de ataque en tiempo real mediante reglas personalizadas y transmite alertas a un dashboard en vivo vía WebSocket.
+Detector de ataques web en registros de acceso: reconoce fuerza bruta, SQLi, XSS, path traversal y escáneres con reglas propias, y muestra las alertas en vivo en un panel vía WebSocket. Detecta y avisa; no bloquea.
 
 `FastAPI` `Python` `Redis Streams` `Next.js` `WebSockets` `PostgreSQL`
 
 ![Código a pedido](https://img.shields.io/badge/CÓDIGO_A_PEDIDO-555555?style=for-the-badge&logo=github&logoColor=white)
-![Demo en pausa](https://img.shields.io/badge/DEMO_EN_PAUSA-555555?style=for-the-badge&logo=vercel&logoColor=white)
+[![Demo](https://img.shields.io/badge/DEMO-3FB950?style=for-the-badge&logo=vercel&logoColor=white)](https://log-sentinel-eta.vercel.app/demo)
 
 ---
 
