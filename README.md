@@ -66,7 +66,7 @@ Plataforma de reconocimiento automatizado para auditorías de seguridad autoriza
 `FastAPI` `Python` `Next.js` `PostgreSQL` `Railway`
 
 ![Código a pedido](https://img.shields.io/badge/CÓDIGO_A_PEDIDO-555555?style=for-the-badge&logo=github&logoColor=white)
-![Demo en pausa](https://img.shields.io/badge/DEMO_EN_PAUSA-555555?style=for-the-badge&logo=vercel&logoColor=white)
+[![Demo](https://img.shields.io/badge/DEMO-3FB950?style=for-the-badge&logo=vercel&logoColor=white)](https://recon-scope.vercel.app/demo)
 
 ---
 
