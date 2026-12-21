@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./banner-mono-light.svg" alt="Franco Villagra — Full Stack Developer · Seguridad Aplicada · Construyo software. Lo defiendo." width="100%" />
+<img src="./banner-mono-light.svg" alt="Franco Villagra — Pentester web · Desarrollador full stack · Construyo software. Lo defiendo." width="100%" />
 
 <br><br>
 
-[![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://francoverse.vercel.app)
+[![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-000000?style=for-the-badge&logo=cloudflare&logoColor=white)](https://francoverse.fvillagra-dev.workers.dev/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/franco-villagra)
 [![Email](https://img.shields.io/badge/📧_EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fvillagra.dev@gmail.com)
 
@@ -14,9 +14,11 @@
 
 ## 🧑‍💻 Sobre mí
 
-Soy Desarrollador Full Stack: construyo aplicaciones web aplicando ciberseguridad desde el diseño. Expongo vulnerabilidades construyendo herramientas ofensivas, para neutralizarlas. Combino desarrollo en TypeScript/Next.js y Python/FastAPI con seguridad a lo largo de todo el ciclo de vida del software (SDLC).
+Soy pentester web y desarrollador full stack. Construyo aplicaciones web seguras y herramientas de seguridad ofensiva y defensiva con TypeScript/Next.js y Python/FastAPI.
 
-Actualmente estudio la Licenciatura en Ciberdefensa (FADENA), con base sólida en Desarrollo Full Stack (UTN). Los proyectos con interfaz tienen una demo pública para probarlos sin crear cuenta, y están construidos con estándares profesionales de seguridad.
+**Revisión de seguridad de tu app web:** pongo a prueba tu app con técnicas de hacking ético y te entrego cada falla con su solución. El informe llega en 7 días hábiles. Más detalles en mi [portfolio](https://francoverse.fvillagra-dev.workers.dev/servicio).
+
+Tengo 8 años de experiencia como auditor. Los proyectos con interfaz tienen una demo pública para probarlos sin crear cuenta.
 
 ---
 
@@ -88,6 +90,7 @@ API REST endurecida para producción con JWT (access de 15 min / refresh de 7 d�
 `Next.js` `TypeScript` `JWT` `bcrypt` `Redis` `Prisma`
 
 ![Código a pedido](https://img.shields.io/badge/CÓDIGO_A_PEDIDO-555555?style=for-the-badge&logo=github&logoColor=white)
+[![Demo](https://img.shields.io/badge/DEMO-3FB950?style=for-the-badge&logo=vercel&logoColor=white)](https://auth-api-security.vercel.app/demo)
 
 ---
 
@@ -102,15 +105,15 @@ Escáner pasivo de seguridad web: revisa HTTPS y el certificado TLS (vencido, au
 
 ---
 
-## 🎓 Certificaciones y Formación
+## 🎓 Formación
 
-| Estado | Certificación |
-|:------:|:--------------|
-| 🚩 En curso | Licenciatura en Ciberdefensa — FADENA |
-| 🎯 Próxima | AWS Certified Cloud Practitioner |
-| 📘 Planeada | CompTIA Security+ |
-| 📘 Planeada | CEH (Certified Ethical Hacker) |
-| 🏆 Objetivo | OSCP (Offensive Security Certified Professional) |
+- **Diplomatura en Desarrollo Full Stack** — Universidad Tecnológica Nacional (UTN) · 2023
+- **Licenciatura en Ciberdefensa** — Facultad de Defensa Nacional (FADENA) · Iniciada en 2025
+
+## 📜 Certificaciones
+
+- **Curso Universitario de Ciberseguridad (Módulo III) y Taller** — Facultad de Ingeniería del Ejército (UNDEF) · 2026
+- **PortSwigger Web Security Academy** — Laboratorios prácticos de pentesting web
 
 ---
 
@@ -124,7 +127,7 @@ Estoy siempre abierto a colaborar, escuchar ideas y nuevas oportunidades.
 
 <br>
 
-[![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://francoverse.vercel.app)
+[![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-000000?style=for-the-badge&logo=cloudflare&logoColor=white)](https://francoverse.fvillagra-dev.workers.dev/)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/franco-villagra)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Fr4nconv)
 
