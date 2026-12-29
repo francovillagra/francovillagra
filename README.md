@@ -4,7 +4,12 @@
 
 <br><br>
 
+<sub>🇬🇧 <b>English:</b> web pentester and full stack developer. Portfolio, sample report and CV in English at <a href="https://francoverse.fvillagra-dev.workers.dev/en">francoverse.fvillagra-dev.workers.dev/en</a>.</sub>
+
+<br><br>
+
 [![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-000000?style=for-the-badge&logo=cloudflare&logoColor=white)](https://francoverse.fvillagra-dev.workers.dev/)
+[![Portfolio (EN)](https://img.shields.io/badge/🌐_PORTFOLIO_%28EN%29-000000?style=for-the-badge&logo=cloudflare&logoColor=white)](https://francoverse.fvillagra-dev.workers.dev/en)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/franco-villagra)
 [![Freelancer](https://img.shields.io/badge/FREELANCER-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white)](https://www.freelancer.com.ar/u/fvillagradev)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/franconv_/)
@@ -134,6 +139,7 @@ Estoy siempre abierto a colaborar, escuchar ideas y nuevas oportunidades.
 <br>
 
 [![Portfolio](https://img.shields.io/badge/🌐_PORTFOLIO-000000?style=for-the-badge&logo=cloudflare&logoColor=white)](https://francoverse.fvillagra-dev.workers.dev/)
+[![Portfolio (EN)](https://img.shields.io/badge/🌐_PORTFOLIO_%28EN%29-000000?style=for-the-badge&logo=cloudflare&logoColor=white)](https://francoverse.fvillagra-dev.workers.dev/en)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/franco-villagra)
 [![Freelancer](https://img.shields.io/badge/FREELANCER-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white)](https://www.freelancer.com.ar/u/fvillagradev)
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/franconv_/)
